@@ -7,8 +7,9 @@
     <link rel="icon" type="image/png" href="assets/images/icon/ikon.png">
 
     <!-- css for page-->
-    <link rel="stylesheet" href="assets/css/style.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/main.js"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <!-- google font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -54,7 +55,7 @@
                     <a class="nav-link" href="https://akusuffian.wordpress.com/">Blog</a>
                     </li>
                     <li class="nav-item">
-                    <a class="nav-link" href="resume.html">Resume</a>
+                    <a class="nav-link" href="about.html">About</a>
                     </li>
                     <li class="nav-item">
                     <a class="nav-link" href="contact.html">Contact</a>
@@ -83,6 +84,9 @@
                         <i class="bi bi-spotify fs-4"></i>
                     </a>
                 </div>
+                <button class="theme-toggle ms-lg-3" type="button" data-theme-toggle aria-pressed="true" aria-label="Switch to light theme">
+                    <i class="bi bi-sun-fill" aria-hidden="true"></i><span>Light mode</span>
+                </button>
             </div>
             </nav>
     </header>
@@ -112,114 +116,167 @@
 
 
         <section id="section2">
-    <h2 style="font-weight: 800; margin-bottom: 25px;">Portfolio & Exploration</h2>
-    
-    <div class="grid-container">
-        <div class="card">
-            <div>
-                <h3><i class="fa-solid fa-rocket"></i> Project Overview</h3>
-                <ul class="card-list">
-                    <li>EGOVERNMENT FRAMEWORK FOR BUDGETING USING FUZZY RULES</li>
-                    <li>Mango Leaf Disease Detection</li>
-                    <li>Rakanku – Buddy Application</li>
-                </ul>
-            </div>
-            <a href="project.html" class="btn-see-more">See more</a>
-        </div>
+    <div class="section-heading">
+        <span class="section-kicker"><span class="tech-live-dot" aria-hidden="true"></span> SELECTED WORK / QUICK LINKS</span>
+        <h2>Portfolio &amp; Exploration</h2>
+        <p>Projects, research, and code from the things I like to build and investigate.</p>
+    </div>
 
-        <div class="card">
-            <div>
-                <h3><i class="fa-solid fa-magnifying-glass"></i> Research Overview</h3>
-                <ul class="card-list">
-                    <li>SYSTEMATIC LITERATURE REVIEW OF ARTIFICIAL INTELLIGENCE (AI) IN MUSIC COMPOSITION</li>
-                    <li>Case Study Of Kupi Borneo</li>
-                </ul>
+    <div class="grid-container overview-grid">
+        <article class="card overview-card overview-card--projects" data-index="01">
+            <div class="overview-card-head">
+                <span class="overview-icon"><i class="fa-solid fa-rocket" aria-hidden="true"></i></span>
+                <span class="overview-index">01 / BUILD</span>
             </div>
-            <a href="research.html" class="btn-see-more">See more</a>
-        </div>
+            <div class="overview-card-copy">
+                <h3>Project Overview</h3>
+                <p class="overview-description">Software builds, applied AI, and ideas made tangible.</p>
+            </div>
+            <ul class="overview-list">
+                <li>eGovernment budgeting with fuzzy rules</li>
+                <li>Mango leaf disease detection</li>
+                <li>Rakanku buddy application</li>
+            </ul>
+            <a href="project.html" class="btn-see-more"><span>Explore projects</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
 
-        <div class="card">
-            <div>
-                <h3><i class="fa-brands fa-github"></i> GitHub Repositories</h3>
-                <div style="margin-bottom: 15px;">
-                    <div style="background:#f5f5f5; padding:10px; border-radius:8px; margin-bottom:8px;">
-                        <i class="fa-solid fa-folder-open" style="color:#f1c40f;"></i> mango-leaf-disease-classification
-                    </div>
-                    <div style="background:#f5f5f5; padding:10px; border-radius:8px; margin-bottom:8px;">
-                        <i class="fa-solid fa-folder-open" style="color:#f1c40f;"></i> eGOVERNMENT-BUDGETING-FRAMEWORK-USING-FUZZY-RULES-DECISIONMAKING
-                    </div>
+        <article class="card overview-card overview-card--research" data-index="02">
+            <div class="overview-card-head">
+                <span class="overview-icon"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></span>
+                <span class="overview-index">02 / DISCOVER</span>
+            </div>
+            <div class="overview-card-copy">
+                <h3>Research Overview</h3>
+                <p class="overview-description">Exploring the questions behind technology and its impact.</p>
+            </div>
+            <ul class="overview-list">
+                <li>AI in music composition — literature review</li>
+                <li>Kupi Borneo case study</li>
+            </ul>
+            <a href="research.html" class="btn-see-more"><span>Explore research</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+
+        <article class="card overview-card overview-card--github" data-index="03">
+            <div class="overview-card-head">
+                <span class="overview-icon"><i class="fa-brands fa-github" aria-hidden="true"></i></span>
+                <span class="overview-index">03 / OPEN SOURCE</span>
+            </div>
+            <div class="overview-card-copy">
+                <h3>GitHub Repositories</h3>
+                <p class="overview-description">A closer look at the code behind selected projects.</p>
+            </div>
+            <ul class="repo-list">
+                <li><i class="fa-solid fa-folder-open" aria-hidden="true"></i><span>mango-leaf-disease-classification</span></li>
+                <li><i class="fa-solid fa-folder-open" aria-hidden="true"></i><span>eGovernment fuzzy-rules framework</span></li>
+            </ul>
+            <a href="https://github.com/suffianbakar?tab=repositories" class="btn-see-more"><span>Browse repositories</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+
+        <div class="card tech-stack-card">
+            <div class="tech-stack-heading">
+                <div>
+                    <span class="tech-stack-kicker"><span class="tech-live-dot" aria-hidden="true"></span> SOUND CHECK / TOOLKIT</span>
+                    <h3><i class="fa-solid fa-code" aria-hidden="true"></i> Tech Stack</h3>
                 </div>
+                <span class="tech-stack-count"><strong>14</strong> IN ROTATION</span>
             </div>
-            <a href="https://github.com/suffianbakar?tab=repositories" class="btn-see-more">See more</a>
+            <p class="tech-stack-description">The tools I use to build, test, and bring ideas to life.</p>
+
+            <ul class="tech-grid list-unstyled">
+                <li class="tech-item tech-item--language">
+                    <span class="tech-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></span>
+                    <span class="tech-item-copy"><span class="tech-name">C++</span><span class="tech-type">Language</span></span>
+                </li>
+                <li class="tech-item tech-item--web">
+                    <span class="tech-icon"><i class="fa-brands fa-js" aria-hidden="true"></i></span>
+                    <span class="tech-item-copy"><span class="tech-name">JavaScript</span><span class="tech-type">Web</span></span>
+                </li>
+                <li class="tech-item tech-item--web">
+                    <span class="tech-icon"><i class="fa-brands fa-html5" aria-hidden="true"></i></span>
+                    <span class="tech-item-copy"><span class="tech-name">HTML</span><span class="tech-type">Web</span></span>
+                </li>
+                <li class="tech-item tech-item--web">
+                    <span class="tech-icon"><i class="fa-brands fa-bootstrap" aria-hidden="true"></i></span>
+                    <span class="tech-item-copy"><span class="tech-name">Bootstrap</span><span class="tech-type">Web</span></span>
+                </li>
+                <li class="tech-item tech-item--web">
+                    <span class="tech-icon"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i></span>
+                    <span class="tech-item-copy"><span class="tech-name">CSS</span><span class="tech-type">Web</span></span>
+                </li>
+                <li class="tech-item tech-item--data">
+                    <span class="tech-icon"><i class="fa-solid fa-database" aria-hidden="true"></i></span>
+                    <span class="tech-item-copy"><span class="tech-name">MySQL</span><span class="tech-type">Database</span></span>
+                </li>
+                <li class="tech-item tech-item--data">
+                    <span class="tech-icon"><i class="fa-solid fa-database" aria-hidden="true"></i></span>
+                    <span class="tech-item-copy"><span class="tech-name">Oracle</span><span class="tech-type">Database</span></span>
+                </li>
+                <li class="tech-item tech-item--language">
+                    <span class="tech-icon"><i class="fa-brands fa-java" aria-hidden="true"></i></span>
+                    <span class="tech-item-copy"><span class="tech-name">Java</span><span class="tech-type">Language</span></span>
+                </li>
+                <li class="tech-item tech-item--tool">
+                    <span class="tech-icon"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></span>
+                    <span class="tech-item-copy"><span class="tech-name">Visual Studio Code</span><span class="tech-type">IDE</span></span>
+                </li>
+                <li class="tech-item tech-item--tool">
+                    <span class="tech-icon"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></span>
+                    <span class="tech-item-copy"><span class="tech-name">NetBeans</span><span class="tech-type">JSP / Java EE</span></span>
+                </li>
+                <li class="tech-item tech-item--tool">
+                    <span class="tech-icon"><i class="fa-brands fa-google" aria-hidden="true"></i></span>
+                    <span class="tech-item-copy"><span class="tech-name">Google Colab</span><span class="tech-type">Notebook</span></span>
+                </li>
+                <li class="tech-item tech-item--tool">
+                    <span class="tech-icon"><i class="fa-brands fa-github" aria-hidden="true"></i></span>
+                    <span class="tech-item-copy"><span class="tech-name">GitHub</span><span class="tech-type">Version control</span></span>
+                </li>
+                <li class="tech-item tech-item--tool">
+                    <span class="tech-icon"><i class="fa-brands fa-figma" aria-hidden="true"></i></span>
+                    <span class="tech-item-copy"><span class="tech-name">Figma</span><span class="tech-type">Design</span></span>
+                </li>
+                <li class="tech-item tech-item--tool">
+                    <span class="tech-icon"><i class="fa-solid fa-chart-column" aria-hidden="true"></i></span>
+                    <span class="tech-item-copy"><span class="tech-name">Power BI</span><span class="tech-type">Analytics</span></span>
+                </li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="spotify-section" aria-labelledby="spotify-playlists-heading">
+    <div class="spotify-playlists" aria-labelledby="spotify-playlists-heading">
+        <div class="spotify-playlists-heading">
+            <div>
+                <span class="spotify-kicker">THE PLAYLIST CRATE</span>
+                <h3 id="spotify-playlists-heading">Random pick from my crate</h3>
+            </div>
+            <div class="spotify-playlist-actions">
+                <span class="spotify-playlists-count">SHUFFLE • 6 PLAYLISTS</span>
+                <button class="spotify-shuffle-button" type="button" data-spotify-shuffle>
+                    <i class="fa-solid fa-shuffle" aria-hidden="true"></i><span>Shuffle playlist</span>
+                </button>
+            </div>
         </div>
 
-        <div class="card">
-            <div>
-                <h3><i class="fa-solid fa-code"></i> Tech Stack</h3>
-                <p style="font-size: 0.85rem; color: #666; margin-bottom: 15px;">Programming language and tools that I used:</p>
-                
-                <div class="slider-container">
-                    <div class="slider-track">
-                        <div class="slide-item">
-                            <i class="fa-solid fa-code" style="color: #0010c4;"></i>
-                            <span>C++</span>
-                        </div>
-                        <div class="slide-item">
-                            <i class="fa-brands fa-js" style="color: #F7DF1E;"></i>
-                            <span>JavaScript</span>
-                        </div>
-                        <div class="slide-item">
-                            <i class="fa-brands fa-html5" style="color: #E34F26;"></i>
-                            <span>HTML</span>
-                        </div>
-                        <div class="slide-item">
-                            <i class="fa-brands fa-bootstrap" style="color: #7952B3;"></i>
-                            <span>Bootstrap</span>
-                        </div>
-                        <div class="slide-item">
-                            <i class="fa-brands fa-css3-alt" style="color: #1572B6;"></i>
-                            <span>CSS</span>
-                        </div>
-                        <div class="slide-item">
-                            <i class="fa-solid fa-database" style="color: #e7cc00;"></i>
-                            <span>MySQL</span>
-                        </div>
-                        <div class="slide-item">
-                            <i class="fa-solid fa-database" style="color: #c10000;"></i>
-                            <span>Oracle</span>
-                        </div>
-                        <div class="slide-item">
-                            <i class="fa-brands fa-java" style="color: #007396;"></i>
-                            <span>Java</span>
-                        </div>
-                        <div class="slide-item">
-                            <i class="fa-solid fa-laptop-code" style="color: #0063f8;"></i>
-                            <span>Visual Studio Code</span>
-                        </div>
-                        <div class="slide-item">
-                            <i class="fa-solid fa-laptop-code" style="color: #7d3a00;"></i>
-                            <span>Netbean (JSP, Java EE)</span>
-                        </div>
-                        <div class="slide-item">
-                            <i class="fa-brands fa-google" style="color: #ebf442;"></i>
-                            <span>Google Colab</span>
-                        </div>
-                        <div class="slide-item">
-                            <i class="fa-brands fa-github" style="color: #040404;"></i>
-                            <span>Github</span>
-                        </div>
-                        <div class="slide-item">
-                            <i class="fa-brands fa-figma" style="color: #0046de;"></i>
-                            <span>Figma</span>
-                        </div>
-                        <div class="slide-item">
-                            <i class="fa-solid fa-chart-column" style="color: #F2C811;"></i>
-                            <span>Power BI</span>
-                        </div>
-                    </div>
-                </div>
+        <div class="spotify-featured-player">
+            <div class="spotify-featured-copy">
+                <span class="spotify-featured-label"><i class="fa-solid fa-headphones" aria-hidden="true"></i> RANDOM PLAYLIST</span>
+                <h4 data-spotify-featured-title>Finding a playlist…</h4>
+                <p>Press play in the Spotify player to listen.</p>
             </div>
+            <iframe
+                title="Random Spotify playlist player"
+                data-spotify-player
+                src="about:blank"
+                width="100%"
+                height="152"
+                loading="lazy"
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
         </div>
+
     </div>
 </section>
 
@@ -233,6 +290,5 @@
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-A3h7uVEmL0nYqg/gnCjRw2QhIQJhaxVVuHR0hihmC7iO8yMZVpdpJZx0QHT+l76i" crossorigin="anonymous"></script>
-    <script src="assets/js/main.js"></script>
 </body>
 </html>
